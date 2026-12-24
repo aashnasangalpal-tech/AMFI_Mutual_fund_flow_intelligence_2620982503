@@ -3,6 +3,8 @@
 Analysis of investor money flows in India's open-ended mutual funds, **April 2024 – November 2026** (32 months, ₹ crore).
 
 [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/10QsgLrzLxcrStx1TcigyGz9bjA3hjNXG)
+[![Google Docs](https://img.shields.io/badge/Live_Capstone-Google_Docs-00a887?style=flat&logo=googledocs)](https://docs.google.com/document/d/1EZ20MrM7MKpy0JgH6cU3BTZ1zekeyX1cb82lSIEU-A4/edit?usp=sharing)
+
 
 ## Objective
 Assets under management (AUM) alone do not show how much new money investors bring in. This project separates **net investor flows** from **other changes** (mainly market movement) and compares fund groups and categories.
