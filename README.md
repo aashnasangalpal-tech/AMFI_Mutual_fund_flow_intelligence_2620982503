@@ -15,8 +15,8 @@ Assets under management (AUM) alone do not show how much new money investors bri
 - Weakest category: **Banking and PSU Debt Fund** (₹25,401 crore net outflow).
 
 ## Dashboard
-![Finance dashboard](finance_dashboard.png)
-
+![Finance dashboard](dashboard_1.png)
+![Finance dashboard](dashboard_2.png)
 ## Workflow
 1. Load the monthly AMFI Excel reports
 2. Extract category-level inflows, redemptions, net flows and AUM
